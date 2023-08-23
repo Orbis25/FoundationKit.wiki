@@ -18,6 +18,7 @@ This library is separated in 4 components or nuggets:
 
 `Only mark items are completed`
 
+- [Getting Started](https://github.com/Orbis25/FoundationKit/wiki/Project-Initialization)
 - [Repositories]()
   - [Repository Pattern](#repository-pattern) ✅
   - [Repository Pattern with AutoMapper]() ✅
