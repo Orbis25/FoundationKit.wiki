@@ -61,11 +61,11 @@ This controller is used with `BaseRepository` class please see the definition in
 Note: For endpoints work you need create the pages with same name that this methods
 
 
-* `GetById` : Get entity by id
+* `Update` : Get entity by id [get]
+* `Update`: Update entity [post]
 * `Create`: Add new entity
 * `Delete`: Apply Soft remove to entity
 * `Index`: Get list paginated
-* `Update`: Update entity
 * `GetUserId`: Get user id from claim by default usage the `NameIdentifier` and you can specified you claimType.
 * `ShowAlert`: Show Sweetalert2 alerts please see the example:`FoundationKit.Web.Example\Controllers\HomeController.cs`. 
   * Note: You need add SweetAlert2 to project and usage the `@Html.RenderAlerts(TempData);` where you usage this. example: `FoundationKit.Web.Example\Views\Home\Index.cshtml`
