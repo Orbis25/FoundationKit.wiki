@@ -63,7 +63,8 @@ Note: For endpoints work you need create the pages with same name that this meth
 
 * `Update` : Get entity by id [get]
 * `Update`: Update entity [post]
-* `Create`: Add new entity
+* `Create`: Add new entity [get]
+* `Create`: Add new entity [post]
 * `Delete`: Apply Soft remove to entity
 * `Index`: Get list paginated
 * `GetUserId`: Get user id from claim by default usage the `NameIdentifier` and you can specified you claimType.
