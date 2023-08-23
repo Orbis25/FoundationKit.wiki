@@ -19,9 +19,9 @@ This library is separated in 4 components or nuggets:
 `Only mark items are completed`
 
 - [Getting Started](https://github.com/Orbis25/FoundationKit/wiki/Project-Initialization)
-- [Repositories]()
-  - [Repository Pattern](#repository-pattern) ✅
-  - [Repository Pattern with AutoMapper]() ✅
+- [Repositories](https://github.com/Orbis25/FoundationKit/wiki/Repositories)
+  - [Repository Pattern](https://github.com/Orbis25/FoundationKit/wiki/Repositories#baserepository) ✅
+  - [Repository Pattern with AutoMapper](https://github.com/Orbis25/FoundationKit/wiki/Repositories#maprepository) ✅
   - Filter repository
   - Firebase Repository
 - AMQP RABBIT Integration
@@ -37,25 +37,26 @@ This library is separated in 4 components or nuggets:
   - Date validation
   - Get credit card type
 - Configuration, models and enums
-  - [BaseModels]() 
-    - [BaseModel](#base-model) ✅
-    - [BaseOutput]() ✅
-    - [BaseEdit]() ✅
-    - [BaseInput]() ✅
+  - [BaseModels](https://github.com/Orbis25/FoundationKit/wiki/Base-Models#base-models) ✅
+    - [BaseModel](https://github.com/Orbis25/FoundationKit/wiki/Base-Models#basemodel-class) ✅
+    - [BaseBasicModel ](https://github.com/Orbis25/FoundationKit/wiki/Base-Models#basebasicmodel-class) ✅
+    - [BaseOutput](https://github.com/Orbis25/FoundationKit/wiki/Base-Models#baseoutput-class) ✅
+    - [BaseEdit](https://github.com/Orbis25/FoundationKit/wiki/Base-Models#baseedit-class) ✅
+    - [BaseInput](https://github.com/Orbis25/FoundationKit/wiki/Base-Models#baseinput-class) ✅
     - BaseResponse
-  - [Pagination]() ✅
-    - [Paginate](#paginate) ✅
-    - [PaginationResult](#paginate) ✅
-  - [Enums]() 
-    - [MvcCoreNotification]() ✅
-  - [DbContext]() 
-    - [FoundationKitDbContext]() ✅
-    - [FoundationKitIdentityDbContext]() ✅
+  - [Pagination](https://github.com/Orbis25/FoundationKit/wiki/Pagination#pagination) ✅
+    - [Paginate](https://github.com/Orbis25/FoundationKit/wiki/Pagination#paginate-class) ✅
+    - [PaginationResult](https://github.com/Orbis25/FoundationKit/wiki/Pagination#paginationresult) ✅
+  - [Enums](https://github.com/Orbis25/FoundationKit/wiki/Enums#enums) 
+    - [MvcCoreNotification](https://github.com/Orbis25/FoundationKit/wiki/Enums#mvccorenotification) ✅
+  - [DbContext](https://github.com/Orbis25/FoundationKit/wiki/DbContext) 
+    - [FoundationKitDbContext](https://github.com/Orbis25/FoundationKit/wiki/DbContext#foundationkitdbcontext) ✅
+    - [FoundationKitIdentityDbContext](https://github.com/Orbis25/FoundationKit/wiki/DbContext#foundationkitidentitydbcontext) ✅
     - Base EF Configuration
-  - [Controllers]() 
-    - [ApiCoreController](#core-api-controllers)✅
-    - [ApiMapController](#core-api-controllers)✅
-    - [MvcCoreController](#core-api-controllers)✅
+  - [Controllers](https://github.com/Orbis25/FoundationKit/wiki/Controllers#controllers) 
+    - [ApiCoreController](https://github.com/Orbis25/FoundationKit/wiki/Controllers#apicorecontroller)✅
+    - [ApiMapController](https://github.com/Orbis25/FoundationKit/wiki/Controllers#apimapcontroller)✅
+    - [MvcCoreController](https://github.com/Orbis25/FoundationKit/wiki/Controllers#mvccorecontroller)✅
     - MvcMapController
 - Services
   - Mail Service
@@ -67,11 +68,9 @@ This library is separated in 4 components or nuggets:
   - RSA Encryption / Decryption,
   - Format amounts  
   - MD5 HASH
-- Extensions
-  - Enum extensions 
-    - [GetAttribute](#GetAttribute) ✅
-  - Controller extensions
-    -  [SendNotification]()✅
+  - [Extensions](https://github.com/Orbis25/FoundationKit/wiki/Extensions#extensions)
+  - [Enum extensions](https://github.com/Orbis25/FoundationKit/wiki/Extensions#enumextension)
+  - [Controller extensions](https://github.com/Orbis25/FoundationKit/wiki/Extensions#controllerextensions)
   - Base SecurityApi key Model
   - API key validation with swagger
   - Minimals api extensions
