@@ -75,8 +75,12 @@ This library is separated in 4 components or nuggets:
   - API key validation with swagger
   - Minimals api extensions
   - ICollection extensions
- - Others
+ - [Others](https://github.com/Orbis25/FoundationKit/wiki/Others)
+    - Multi schema migrations ✅
+    - Base EF Configurations ✅
     - Cookie based auth
     - Base response
     - Serilog
     - IApplicationContext
+
+
