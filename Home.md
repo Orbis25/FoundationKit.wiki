@@ -78,6 +78,7 @@ This library is separated in 4 components or nuggets:
  - [Others](https://github.com/Orbis25/FoundationKit/wiki/Others)
     - Multi schema migrations ✅
     - Base EF Configurations ✅
+    - Tag Pagination
     - Cookie based auth
     - Base response
     - Serilog
