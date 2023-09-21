@@ -71,7 +71,12 @@ Note: For endpoints work you need create the pages with same name that this meth
 * `ShowAlert`: Show Sweetalert2 alerts please see the example:`FoundationKit.Web.Example\Controllers\HomeController.cs`. 
   * Note: You need add SweetAlert2 to project and usage the `@Html.RenderAlerts(TempData);` where you usage this. example: `FoundationKit.Web.Example\Views\Home\Index.cshtml`
 
+this controller permit override the next variables for change messages defined:
 
+ - CreateSuccess
+ - CreateError
+ - UpdateSuccess
+ - UpdateError
 
 
 Example:
