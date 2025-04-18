@@ -94,5 +94,30 @@ En el archivo `Program.cs`, se configura la aplicación para utilizar los servic
 
 ---
 
+#Generar key
+```cs
+using System;
+using System.Security.Cryptography;
+
+class Program
+{
+    static void Main()
+    {
+        using (var rsa = RSA.Create(2048)) // Puedes usar 2048 o 4096 bits
+        {
+            var privateKey = Convert.ToBase64String(rsa.ExportRSAPrivateKey());
+            var publicKey = Convert.ToBase64String(rsa.ExportRSAPublicKey());
+
+            Console.WriteLine("Private Key (base64):");
+            Console.WriteLine(privateKey);
+
+            Console.WriteLine("\nPublic Key (base64):");
+            Console.WriteLine(publicKey);
+        }
+    }
+}
+
+```
+
 Esta documentación proporciona una visión general de los componentes clave relacionados con la encriptación en el proyecto y cómo configurarlos en la aplicación.
 
