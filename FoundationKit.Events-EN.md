@@ -1,7 +1,5 @@
 # FoundationKit.Events
 
-> **⚠️ Important Note:** This is **beta version 0.0.1** and is **not production tested**. Use with caution.
-
 **FoundationKit.Events** is a library designed to simplify the implementation of messaging patterns and distributed events using **RabbitMQ** in .NET applications. This library abstracts the complexity of configuring connections, channels, and consumers, allowing developers to focus on business logic.
 
 ## 🚀 Key Features
